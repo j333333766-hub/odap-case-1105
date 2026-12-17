@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오답의 재발견 × 읽걷쓰AI · 구월중학교</title>
+<meta name="description" content="첫 생각 → 반례 탐구 → 다시 생각. 틀린 생각을 지우지 않는 중1 회전체 수업을 직접 해 보고, 읽걷쓰와 H-A-H 흐름으로 살펴봅니다.">
+<meta property="og:title" content="틀린 생각도 배움의 기록이 된다 — 오답의 재발견 × 읽걷쓰AI">
+<meta property="og:description" content="구월 읽걷쓰AI 실천단의 중1 회전체 수업. 3분이면 직접 해 볼 수 있어요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+@font-face{font-family:"Jalnan Gothic";src:url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_231029@1.1/JalnanGothic.woff") format("woff");font-display:swap}
+:root{color-scheme:only light;--brand:#7DCBB5;--deep:#23705D;--tint:#D6ECE7;--band:#EAF6F2;--red:#B83F37;--redsoft:#FDECEA;--navy:#3B55A0;--navysoft:#E9EEF9;--ink:#1B1F2A;--ink2:#4A4F5C;--line:#DFE3EA;
+--disp:"Jalnan Gothic","Pretendard Variable",Pretendard,sans-serif;--body:"Pretendard Variable",Pretendard,"Noto Sans KR","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.7 var(--body);color:var(--ink2);background:#fff;word-break:keep-all;overflow-wrap:break-word}
+.in{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:var(--disp);font-weight:400;color:var(--ink);line-height:1.35;margin:0}
+h1{font-size:clamp(28px,6vw,46px)}h2{font-size:clamp(23px,4.4vw,32px);margin-bottom:10px}
+h3{margin:0 0 6px;color:var(--ink);font-size:19px}p{margin:0 0 12px}
+section{padding:52px 0}section.band{background:var(--band)}
+header.hero{background:var(--brand);padding:44px 0 40px;color:#12372E}
+.hero p{font-size:18px;max-width:640px;margin:14px 0 22px}
+.school{font-weight:700;margin-bottom:12px}
+.btn{display:inline-block;font:700 17px var(--body);padding:13px 22px;border-radius:12px;border:2px solid var(--deep);background:var(--deep);color:#fff;text-decoration:none;cursor:pointer}
+.btn.line{background:#fff;color:var(--deep)}.btn:disabled{background:#C9CFD6;border-color:#C9CFD6;color:#5A606B;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.step{margin-top:18px}[hidden]{display:none!important}
+.tag{display:inline-block;font-weight:800;font-size:15px;border-radius:8px;padding:3px 10px;margin-bottom:10px;color:#fff}
+.H{background:var(--navy)}.A{background:var(--red)}
+.say{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+.say div{border-radius:14px;padding:14px 16px;background:var(--navysoft);color:var(--ink)}.say div:first-child{background:var(--redsoft)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px;padding:0;border:0}
+.opts legend{font-weight:700;color:var(--ink);padding:0;margin-bottom:8px}
+.opts label{position:relative;cursor:pointer}.opts input{position:absolute;opacity:0;inset:0}
+.opts span{display:block;border:2px solid var(--line);border-radius:12px;padding:9px 15px;font-weight:600;color:var(--ink);background:#fff}
+.opts input:checked+span{border-color:var(--deep);background:var(--tint)}.opts input:focus-visible+span{outline:3px solid var(--navy);outline-offset:2px}
+textarea{width:100%;font:400 17px/1.6 var(--body);border:2px solid var(--line);border-radius:12px;padding:10px 14px;margin:4px 0 14px;color:var(--ink)}
+label.t{font-weight:700;color:var(--ink)}
+.lab{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:8px 0}
+.lab figure{margin:0;text-align:center;border:1px solid var(--line);border-radius:12px;padding:8px;background:#fff}
+.lab canvas{width:100%;height:auto;display:block}.lab figcaption{font-size:15px;font-weight:600;color:var(--ink)}
+.sl{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;font-weight:700;color:var(--ink);margin:8px 0}
+.sl input{width:100%;accent-color:var(--deep);height:30px}
+#see{font-weight:700;color:var(--ink);background:var(--band);border-radius:10px;padding:10px 14px;margin:10px 0}
+.ask{border-left:5px solid var(--red);background:var(--redsoft);padding:12px 16px;border-radius:0 12px 12px 0;color:var(--ink);margin:14px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.note{font-size:15px}
+table{width:100%;border-collapse:collapse;margin-top:16px;background:#fff}th,td{border:1px solid var(--line);padding:11px 13px;text-align:left;vertical-align:top}th{background:var(--tint);color:var(--ink)}
+.big{font:400 clamp(30px,6vw,44px)/1.2 var(--disp);color:var(--deep)}
+.bar{display:flex;height:46px;gap:2px;margin:16px 0 10px}.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;color:#fff}
+.key{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--ink)}.key b{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-1px}
+blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;color:var(--ink)}
+pre{white-space:pre-wrap;word-break:keep-all;font:400 16px/1.7 var(--body);background:#F6F8FA;border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--ink);margin:14px 0}
+.links a{color:var(--deep);font-weight:700}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:15px}
+@media(max-width:760px){.say,.two,.three{grid-template-columns:1fr}.lab{grid-template-columns:1fr 1fr}.lab figure:nth-child(2){grid-column:1/-1;grid-row:1}.sl{grid-template-columns:1fr;gap:2px}section{padding:40px 0}
+table.r thead{display:none}table.r tr{display:block;border:1px solid var(--line);margin-bottom:10px}table.r td{display:block;border:0;padding:8px 13px}table.r td:first-child{background:var(--tint);font-weight:700;color:var(--ink)}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+  <div class="school">구월중학교 구월 읽걷쓰AI 실천단 · 중1 수학 회전체</div>
+  <h1>틀린 생각도<br>배움의 기록이 된다</h1>
+  <p>「오답의 재발견」 수업은 정답을 먼저 알려 주지 않습니다. 학생이 자기 생각을 쓰고, 반례를 만나고, 스스로 다시 판단합니다.</p>
+  <a class="btn" href="#try">학생처럼 직접 해 보기(약 3분)</a>
+</div></header>
+
+<main>
+<section id="try"><div class="in">
+  <h2>먼저, 내 생각을 남겨 보세요</h2>
+  <p>실제 1차시 수업의 첫 질문입니다. 여기에 쓴 글은 어디에도 저장되거나 전송되지 않습니다.</p>
+
+  <div class="card step" id="s1">
+    <span class="tag H">H 나의 첫 생각</span>
+    <h3>누구의 말이 맞을까요?</h3>
+    <div class="say"><div><b>민수</b><br>“회전체를 회전축에 수직인 평면으로 자를 때 생기는 단면은 원 모양이야.”</div><div><b>지연</b><br>“원 모양이 아닐 수도 있어.”</div></div>
+    <fieldset class="opts" data-n="p1"><legend>내 생각</legend></fieldset>
+    <fieldset class="opts" data-n="c1"><legend>얼마나 자신 있나요?</legend></fieldset>
+    <label class="t" for="w1">그렇게 생각한 이유(안 써도 됩니다)</label>
+    <textarea id="w1" rows="2"></textarea>
+    <button class="btn" id="b1" disabled>생각을 남기고 확인하러 가기</button>
+  </div>
+
+  <div class="card step" id="s2" hidden tabindex="-1">
+    <span class="tag A">A 도구로 시험하기</span>
+    <h3>평면도형을 돌리고, 가로로 잘라 보세요</h3>
+    <fieldset class="opts" data-n="sh"><legend>돌릴 도형</legend></fieldset>
+    <div class="lab">
+      <figure><canvas id="k1" width="300" height="300" role="img" aria-label="회전축과 평면도형"></canvas><figcaption>돌리기 전 평면도형</figcaption></figure>
+      <figure><canvas id="k2" width="300" height="300" role="img" aria-label="잘린 회전체"></canvas><figcaption>회전체를 자른 모습</figcaption></figure>
+      <figure><canvas id="k3" width="300" height="300" role="img" aria-label="위에서 본 단면"></canvas><figcaption>위에서 본 단면</figcaption></figure>
+    </div>
+    <div class="sl"><label for="hh">자르는 높이</label><input type="range" id="hh" min="0.4" max="3.6" step="0.05" value="2"></div>
+    <div class="sl" id="dr" hidden><label for="dd">축과의 거리</label><input type="range" id="dd" min="0" max="1.4" step="0.05" value="0.8"></div>
+    <div id="see" aria-live="polite"></div>
+    <div class="ask"><b>되묻는 질문</b><br><span id="q"></span></div>
+    <button class="btn" id="b2" disabled>다시 생각해 보기</button>
+    <p class="note" id="need" style="margin:10px 0 0">도형을 세 가지 이상 잘라 보세요. 마지막 두 도형 가운데 하나는 꼭 살펴보세요.</p>
+  </div>
+
+  <div class="card step" id="s3" hidden tabindex="-1">
+    <span class="tag H">H 다시 생각</span>
+    <h3>처음과 같은 질문입니다. 지금은 누구의 말이 맞다고 생각하나요?</h3>
+    <fieldset class="opts" data-n="p2"><legend>내 생각</legend></fieldset>
+    <fieldset class="opts" data-n="c2"><legend>얼마나 자신 있나요?</legend></fieldset>
+    <label class="t" for="w2">달라진 점(안 써도 됩니다)</label>
+    <textarea id="w2" rows="2"></textarea>
+    <button class="btn" id="b3" disabled>처음 생각과 나란히 보기</button>
+  </div>
+
+  <div class="card step" id="s4" hidden tabindex="-1" aria-live="polite">
+    <h3>처음 생각 → 다시 생각</h3>
+    <div class="two" id="cmp"></div>
+    <p style="margin-top:16px"><b>정리하면,</b> 단면의 바깥 테두리는 언제나 원입니다. 그러나 자르는 높이에서 평면도형이 회전축과 떨어져 있으면 가운데가 뚫린 고리 모양이 됩니다. 그래서 “원 모양이 아닐 수도 있다”는 지연이의 말이 맞습니다.</p>
+    <p>학생 화면에도 ‘오개념’이라는 딱지 대신 이렇게 처음 생각과 다시 생각만 나란히 보여 줍니다.</p>
+    <button class="btn line" id="b4">처음부터 다시 하기</button>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>읽고, 걷고, 쓰는 회전체 수업</h2>
+  <p>읽걷쓰의 흐름을 회전체 단원의 활동으로 풀었습니다.</p>
+  <div class="three">
+    <div class="card"><h3>읽기</h3><p>회전체의 뜻을 글로 읽고, 두 친구의 말을 견주어 읽습니다. 반 친구들의 서로 다른 답도 함께 읽습니다.</p></div>
+    <div class="card"><h3>걷기</h3><p>주변에서 연필, 두루마리 휴지, 농구공 같은 회전체를 찾습니다. 알지오매스 3D로 직접 만들고 잘라 봅니다.</p></div>
+    <div class="card"><h3>쓰기</h3><p>답과 이유, 확신도를 씁니다. 반례를 만난 뒤 달라진 점과 다짐을 쓰고, 만든 회전체를 꾸며 증강현실(AR)로 나타냅니다.</p></div>
+  </div>
+</div></section>
+
+<section><div class="in">
+  <h2>사람이 시작하고, 사람이 판단합니다</h2>
+  <p>AI는 가운데에서 돕기만 합니다. 이것이 사람–AI–사람, H-A-H 흐름입니다.</p>
+  <table class="r"><thead><tr><th>단계</th><th>학생</th><th>교사와 AI</th></tr></thead><tbody>
+    <tr><td>H 첫 생각</td><td>AI 도움 없이 답을 고르고, 이유를 쓰고, 확신도(1~4점)를 표시합니다.</td><td>교사는 정답을 공개하지 않고 모든 처음 생각을 받아들입니다.</td></tr>
+    <tr><td>A 시험하기</td><td>선수 개념 진단에서 틀린 문항을 두고 AI ‘생각 도우미’와 짧게 대화하고, 수업에서는 3D 도구로 반례를 확인합니다.</td><td>AI는 정답 대신 질문을 합니다. 학습 사이트는 답과 확신도로 반 오개념 지도를 그리고, 교사는 이 지도로 반례와 발문을 고릅니다.</td></tr>
+    <tr><td>H 다시 판단</td><td>같은 질문에 다시 답하고, 원의 뜻을 근거로 설명합니다.</td><td>교사는 바뀌지 않은 생각까지 살펴 다음 차시를 고칩니다.</td></tr>
+  </tbody></table>
+  <p class="note" style="margin-top:14px">확신도를 함께 받으면 ‘자신 없는 오답’과 ‘굳게 믿는 오답’을 구별할 수 있습니다. 같은 오답이라도 필요한 도움이 다릅니다.</p>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>119명의 생각은 이렇게 움직였습니다</h2>
+  <p>1차시에서 처음과 다시 생각에 모두 답한 1학년 다섯 학급 학생의 기록입니다.</p>
+  <div class="two">
+    <div class="card"><div class="big">42.9% → 71.4%</div>바른 생각을 고른 학생의 비율</div>
+    <div class="card"><div class="big">39명 중 24명</div>처음에 ‘매우 자신 있게’ 틀렸다가 생각을 바꾼 학생</div>
+  </div>
+  <div class="bar" role="img" aria-label="바른 생각 유지 49명, 틀린 생각에서 바른 생각으로 36명, 틀린 생각 유지 25명, 그 밖의 변화 9명"><i style="flex:49;background:#3B55A0;border-radius:10px 0 0 10px">49</i><i style="flex:36;background:#23705D">36</i><i style="flex:25;background:#B83F37">25</i><i style="flex:9;background:#666C78;border-radius:0 10px 10px 0">9</i></div>
+  <ul class="key"><li><b style="background:#3B55A0"></b>처음부터 바른 생각 49명</li><li><b style="background:#23705D"></b>틀린 생각 → 바른 생각 36명</li><li><b style="background:#B83F37"></b>틀린 생각 그대로 25명</li><li><b style="background:#666C78"></b>그 밖의 변화 9명</li></ul>
+  <p style="margin-top:18px">생각이 그대로인 25명 중 16명은 고리 모양 단면을 “원이라고 부를 수 없다”고 답하고도 처음 주장을 바꾸지 않았습니다. 이 기록을 보고 2차시에 ‘축과의 거리’를 탐구하는 단계를 더했습니다.</p>
+  <div class="two">
+    <blockquote>“회전체의 모양이 안이 파였거나 … 고리 모양이면, 이것은 단면이 원이 아닌 회전체이다. 그래서 나는 전과 생각이 바뀌었다.”</blockquote>
+    <blockquote>“오답이 나와도 부끄러워하지 않겠다.”</blockquote>
+  </div>
+  <p class="note" style="margin-top:12px">학생의 글은 이름 없이 싣고 맞춤법만 다듬었습니다.</p>
+</div></section>
+
+<section><div class="in">
+  <h2>우리 교실에서 써 보기</h2>
+  <p>학습 사이트의 ‘생각 도우미’에 쓴 지시문 14개 규칙 가운데 핵심을 추렸습니다. 학년과 단원을 바꾸어 쓰세요.</p>
+<pre id="pr">너는 중학교 1학년 수학 수업의 ‘생각 도우미’ AI야. 학생이 방금 푼 문항 하나를 두고 짧게 대화하며, 학생이 스스로 자기 생각을 점검하도록 돕는다.
+1. 정답을 먼저 알려 주지 않는다.
+2. ‘오개념’, ‘틀렸다’ 같은 딱지 말을 쓰지 않는다.
+3. 한 번에 2문장, 90자 이내로 말하고 학생이 대답할 수 있는 질문 하나로 끝낸다.
+4. 틀린 부분이 있으면 그 생각을 존중하면서 그림 속 부분, 구체적인 수, 반례를 떠올리게 하는 질문을 한다.
+5. 확신도가 높은데 틀린 경우에는 특히 부드럽게, 직접 확인해 볼 방법을 제안한다.
+6. 아직 배우지 않은 내용은 묻거나 설명하지 않는다.
+7. 이름이나 개인정보를 묻지 않는다.</pre>
+  <button class="btn" id="cp">지시문 복사</button> <span id="cpm" role="status"></span>
+  <p style="margin-top:18px"><b>AI의 답은 교사가 먼저 확인하세요.</b> 우리도 AI가 “단면은 항상 원”이라고 답한 사례를 찾아 바로잡았습니다. 이런 일을 줄이려면 단원의 정확한 개념을 지시문에 함께 넣으세요.</p>
+  <h3 style="margin-top:28px">관련 학습 자료</h3>
+  <ul class="links">
+    <li><a href="rww/hah-lesson-kit.pdf">회전체 H-A-H 수업 자료집(PDF, 6쪽)</a>: 교수학습과정안, 진단 문항, 지시문 전문</li>
+    <li><a href="https://www.algeomath.kr" target="_blank" rel="noopener">알지오매스</a>: 회전체를 만들고 자르는 공학 도구</li>
+    <li><a href="https://askmath.kosac.re.kr/learning-from-mistakes" target="_blank" rel="noopener">한국과학창의재단 「오답의 재발견」</a>: 수업 모델과 자료</li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="in">
+  2026 읽걷쓰AI 교사 실천 공동체 · 구월중학교 구월 읽걷쓰AI 실천단 조창현(수학), 김동현(체육), 전현정(진로)<br>
+  탐정 미션의 수업 흐름·발문·반례는 한국과학창의재단 「오답의 재발견」 입체도형 자료를 따랐고, 진단 도구와 학습 사이트는 학교에서 만들었습니다.
+</div></footer>
+
+<script>
+const $=s=>document.querySelector(s), P=['민수','지연','둘 다 아님'], C=['1 찍었다','2 조금 자신 있다','3 꽤 자신 있다','4 매우 자신 있다'];
+const SH=[['rect','축에 붙은 직사각형'],['cone','축에 붙은 직각삼각형'],['half','반원'],['bowl','한 꼭짓점만 닿은 직각삼각형'],['ring','축에서 떨어진 직사각형']];
+const st={}, seen=new Set();
+function fill(n,items){const f=document.querySelector(`[data-n=${n}]`);items.forEach(([v,t])=>{const l=document.createElement('label'),i=document.createElement('input'),s=document.createElement('span');i.type='radio';i.name=n;i.value=v;s.textContent=t;i.onchange=()=>{st[n]=v;upd(n)};l.append(i,s);f.append(l)})}
+fill('p1',P.map(x=>[x,x]));fill('p2',P.map(x=>[x,x]));fill('c1',C.map(x=>[x,x]));fill('c2',C.map(x=>[x,x]));fill('sh',SH);
+function upd(n){$('#b1').disabled=!(st.p1&&st.c1);$('#b3').disabled=!(st.p2&&st.c2);if(n==='sh'){$('#dr').hidden=st.sh!=='ring';draw()}}
+function go(id){const e=$(id);e.hidden=false;e.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});e.focus({preventScroll:true})}
+const lock=id=>document.querySelectorAll(id+' input,'+id+' textarea,'+id+' .btn').forEach(x=>x.disabled=true);
+
+// 높이 y(0~4)에서 평면도형이 차지하는 구간 [안쪽, 바깥쪽]
+function prof(y){const d=+$('#dd').value;switch(st.sh){case'rect':return[0,2.4];case'cone':return[0,2.4*(1-y/4)];case'half':return[0,Math.sqrt(Math.max(0,4-(y-2)**2))];case'bowl':return[2.4*y/4,2.4];default:return[d,d+1]}}
+const U=58,BASE=262,CX=150,Y=y=>BASE-y*U;
+function draw(){
+  const h=+$('#hh').value,[a,b]=prof(h),N=80;
+  let g=$('#k1').getContext('2d');g.clearRect(0,0,300,300);
+  const ys=i=>2-2*Math.cos(Math.PI*i/N);g.beginPath();for(let i=0;i<=N;i++)g.lineTo(CX+prof(ys(i))[1]*U,Y(ys(i)));for(let i=N;i>=0;i--)g.lineTo(CX+prof(ys(i))[0]*U,Y(ys(i)));g.closePath();g.fillStyle='#D6ECE7';g.fill();g.strokeStyle='#23705D';g.lineWidth=2.5;g.stroke();
+  g.setLineDash([9,5]);g.strokeStyle='#1B1F2A';g.lineWidth=2;g.beginPath();g.moveTo(CX,8);g.lineTo(CX,290);g.stroke();g.setLineDash([]);
+  g.font='600 15px Pretendard,sans-serif';g.fillStyle='#1B1F2A';g.textAlign='right';g.fillText('회전축',CX-8,22);
+  g.strokeStyle='#B83F37';g.lineWidth=2;g.beginPath();g.moveTo(20,Y(h));g.lineTo(292,Y(h));g.stroke();g.lineWidth=6;g.beginPath();g.moveTo(CX+a*U,Y(h));g.lineTo(CX+b*U,Y(h));g.stroke();
+  // 회전체: 얇은 고리를 아래에서 위로 쌓는다
+  g=$('#k2').getContext('2d');g.clearRect(0,0,300,300);const T=.3,S=.86;
+  const ring=(y,f,s)=>{const[i,o]=prof(y),cy=BASE-14-y*U*S;g.beginPath();g.ellipse(CX,cy,o*U*S,o*U*S*T,0,0,7);if(i>.01){g.moveTo(CX+i*U*S,cy);g.ellipse(CX,cy,i*U*S,i*U*S*T,0,0,7)}if(f){g.fillStyle=f;g.fill('evenodd')}if(s){g.strokeStyle=s;g.lineWidth=2;g.stroke()}};
+  const M=160;for(let i=0;i<=M;i++){const y=i/M*h,t=i/M;ring(y,`rgb(${104+38*t|0},${178+30*t|0},${158+30*t|0})`)}
+  ring(h,'#F2A9A3','#B83F37');
+  g.setLineDash([5,5]);g.strokeStyle='#6B7280';g.lineWidth=1.5;for(const s of[-1,1]){g.beginPath();for(let i=0;i<=40;i++){const y=h+(4-h)*i/40;g.lineTo(CX+s*prof(y)[1]*U*S,BASE-14-y*U*S)}g.stroke()}if(prof(4)[1]>.01)ring(4,null,'#6B7280');g.setLineDash([]);
+  // 단면
+  g=$('#k3').getContext('2d');g.clearRect(0,0,300,300);g.beginPath();g.arc(CX,150,b*U*.95,0,7);if(a>.01){g.moveTo(CX+a*U*.95,150);g.arc(CX,150,a*U*.95,0,7)}g.fillStyle='#F2A9A3';g.fill('evenodd');g.strokeStyle='#B83F37';g.lineWidth=2.5;g.stroke();g.fillStyle='#1B1F2A';g.beginPath();g.arc(CX,150,3.5,0,7);g.fill();
+  const hole=a>.01;$('#see').textContent=hole?'이 높이의 단면: 가운데가 뚫려 있습니다.':'이 높이의 단면: 속이 꽉 차 있습니다.';
+  $('#q').textContent=hole?'이 단면을 원 모양이라고 부를 수 있을까요? 원의 뜻을 떠올려 보세요. 가운데는 왜 비었을까요?':'자르는 높이를 바꾸어도 속이 꽉 차 있나요? 다른 도형을 돌려도 언제나 그럴까요?';
+  if(!$('#s2').hidden)seen.add(st.sh);const ok=seen.size>=3&&(seen.has('bowl')||seen.has('ring'));$('#b2').disabled=!ok||!$('#s3').hidden;$('#need').hidden=ok;
+}
+$('#hh').oninput=$('#dd').oninput=draw;
+$('#b1').onclick=()=>{lock('#s1');$('#s2').hidden=false;document.querySelector('[name=sh]').click();go('#s2')};
+$('#b2').onclick=()=>{go('#s3');$('#b2').disabled=true};
+$('#b3').onclick=()=>{lock('#s3');const c=$('#cmp');c.replaceChildren();[['처음 생각',st.p1,st.c1,$('#w1').value],['다시 생각',st.p2,st.c2,$('#w2').value]].forEach(([t,p,k,w])=>{const d=document.createElement('blockquote'),b=document.createElement('b');b.textContent=t;d.append(b,document.createElement('br'),p+' · 확신도 '+k);if(w.trim())d.append(document.createElement('br'),'“'+w.trim()+'”');c.append(d)});go('#s4')};
+$('#b4').onclick=()=>{for(const k in st)delete st[k];seen.clear();document.querySelectorAll('#try input').forEach(x=>{x.disabled=false;if(x.type==='radio')x.checked=false});document.querySelectorAll('#try textarea').forEach(x=>{x.disabled=false;x.value=''});$('#hh').value=2;$('#dd').value=.8;['#s2','#s3','#s4'].forEach(s=>$(s).hidden=true);upd();$('#dr').hidden=true;go('#s1')};
+$('#cp').onclick=async()=>{try{await navigator.clipboard.writeText($('#pr').textContent);$('#cpm').textContent='복사했습니다.'}catch{const r=document.createRange();r.selectNodeContents($('#pr'));getSelection().removeAllRanges();getSelection().addRange(r);$('#cpm').textContent='글을 선택했습니다. 길게 누르거나 Ctrl+C로 복사하세요.'}};
+</script>
+</body>
+</html>
